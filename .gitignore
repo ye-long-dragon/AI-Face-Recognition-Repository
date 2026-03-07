@@ -1,0 +1,47 @@
+# Ignore all files in the "evaluation_outputs" directory
+/evaluation_outputs/*
+
+# Ignore all files in the "logs" directory
+/logs/*
+
+# Ignore all files in the "checkpoints" directory
+/checkpoints/*
+
+# Ignore all files in the "results" directory
+/results/*
+
+# Ignore all files in the "data" directory
+/data/*
+
+# Ignore all files in the "models" directory
+/models/*
+
+# Ignore all files in the "outputs" directory
+/outputs/*
+
+# Ignore all files in the "temp" directory
+/temp/*
+
+# Ignore all files in the "cache" directory
+/cache/*
+
+# Ignore all files in the "debug" directory
+/debug/*
+
+#Ignore all files in "Face Dataset" directory
+/Face Dataset/*
+
+#Ignore all files in testEmbeddings directory
+/testEmbeddings/*
+
+#ignore mobile_face_embeddings.h5 file
+/mobile_face_embedding_model.h5
+
+#Ignore mobile_face_embeddings_model.tflite file
+/mobile_face_embedding_model.tflite
+
+#Ignore testEmbeddings.zip file
+/testEmbeddings.zip
+
+#ignore Face Dataset.zip file
+/Face Dataset.zip
